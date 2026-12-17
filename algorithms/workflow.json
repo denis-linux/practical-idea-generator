@@ -1,0 +1,46 @@
+{
+  "name": "practical_idea_generator",
+  "version": "0.1",
+  "status": "specification_unvalidated",
+  "modes": [
+    "paper_to_ideas",
+    "tool_to_needs",
+    "need_to_tools",
+    "match",
+    "compose"
+  ],
+  "steps": [
+    "Read mistake memory and preserve original input",
+    "Extract source-grounded results with page references and limitations",
+    "Explain problem, mechanism and effect in simple language",
+    "List verified capabilities and candidate applications",
+    "Map each application to a stakeholder need, then backchain to required capabilities",
+    "Check existing alternatives, compatibility, permissions and costs",
+    "Return up to five ideas with minimal tests and evidence status",
+    "Save authorized results and independently verify"
+  ],
+  "idea_fields": [
+    "title",
+    "source_id",
+    "page_or_section",
+    "plain_explanation",
+    "documented_result",
+    "limitations",
+    "application",
+    "stakeholder",
+    "need_hypothesis",
+    "existing_alternatives",
+    "required_tools",
+    "missing_steps",
+    "minimal_test",
+    "metrics",
+    "risks",
+    "evidence_status",
+    "demand_status",
+    "prior_art_status"
+  ],
+  "sources": [
+    "https://github.com/denis-linux/algorithm-factory/blob/main/extrasens/ALG-0080.json",
+    "https://github.com/denis-linux/methodology/blob/main/extrasens-methodologies/science-to-practical-ideas.md"
+  ]
+}
